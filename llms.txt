@@ -1,0 +1,22 @@
+# Touch Office для Android
+
+> Краткая машинночитаемая карточка проекта (llmstxt.org).
+
+Touch Office — офисный редактор и читалка книг для телефонов и планшетов Android: правка
+DOCX с макетом документа, чтение FB2 и EPUB книг, озвучивание текста голосом,
+распознавание записей диктофона на устройстве, пространства поверх локальных и
+сетевых папок. Без учётной записи, облака и телеметрии.
+
+## Факты
+
+- Версия: 0.0.1-alpha (versionCode 1012).
+- Требования: Android 10+ (API 29), arm64-v8a.
+- Движок: Rust (WordCraft), интерфейс: Kotlin и Jetpack Compose.
+- Лицензия: MIT OR Apache-2.0.
+- Репозиторий: https://github.com/SnowCat6/touch-office (ветка витрины, без кода).
+- Сборки: https://github.com/SnowCat6/touch-office/releases
+- Файлы: touch-office-0.0.1-alpha.apk (личная установка, All files access и журнал
+  звонков) и touch-office-0.0.1-alpha-market.apk (для магазинов).
+- Подпись: не отладочная; SHA-256 сертификата
+  4f8580eb943d95f928f8d6b994d84721848e6eadc6f89133fbccbffab9c2b639.
+- Исходный код в этой ветке не публикуется.

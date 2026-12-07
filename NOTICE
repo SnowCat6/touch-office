@@ -1,0 +1,57 @@
+WordCraft for Android
+Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.
+
+This repository holds the Android app and the parts of WordCraft (https://github.com/storytold/wordcraft)
+it builds: the engine crates and assets/.
+Licensed under the MIT License or the Apache License, Version 2.0, at your option
+(LICENSE-MIT, LICENSE-APACHE).
+
+Third-party material
+
+This product bundles third-party material under its own licenses, listed below. The per-file
+list (author, source, license) is in ATTRIBUTION.md.
+
+- Lucide icons (assets/icons/*.svg) — ISC License. See assets/icons/LICENSE-lucide.txt. The Android
+  app turns them into Compose path data at build time.
+- Inter typeface (assets/fonts/Inter-*.ttf) — SIL Open Font License 1.1. See assets/fonts/OFL-Inter.txt.
+- JetBrains Mono typeface (assets/fonts/JetBrainsMono-Regular.ttf) — SIL Open Font License 1.1. See assets/fonts/OFL-JetBrainsMono.txt.
+- Source Sans 3 and Source Serif 4 typefaces (assets/fonts/SourceSans3-*.ttf, SourceSerif4-*.ttf) —
+  SIL Open Font License 1.1. See assets/fonts/OFL-SourceSans3.txt and OFL-SourceSerif4.txt.
+- Hyphenation patterns: English (assets/hyphenation/en-us.pat, our own, CC0-1.0) and the Moby
+  Hyphenator II word list (assets/hyphenation/en-us.dic, public domain); Polish and Italian
+  (hyph-utf8, MIT) and Portuguese (hyph-utf8, BSD 3-clause), each file carrying its notice.
+- Russian spelling dictionary (assets/spelling/ru_RU.wcaff, repacked from
+  https://github.com/Goudron/ru-spelling-dictionary 1.0.9) — Mozilla Public License 2.0. See
+  assets/spelling/LICENSE-ru-spelling-dictionary.txt.
+- Russian morphology dictionary (ruMorph, rumorph-dict-ru 0.8.0 embedded through the rumorph
+  crate; the crate's code is MIT) — CC BY-SA 4.0. See https://github.com/SergeyShk/ruMorph.
+- Fonts from craft-fonts (https://github.com/storytold/craft-fonts), an optional build input
+  (CRAFT_FONTS_DIR) that is not part of this repository. Builds made with it embed the fonts listed in
+  https://github.com/storytold/craft-fonts/blob/main/ATTRIBUTION.md under the SIL Open Font License 1.1.
+- sherpa-onnx 2.0.3 Android AAR (apps/wordcraft-android/android/app/libs/sherpa-onnx-2.0.3.aar) —
+  Apache License 2.0, https://github.com/k2-fsa/sherpa-onnx. It bundles ONNX Runtime (MIT); since
+  2.0.0 it no longer phonemizes text itself.
+- piper-phonemize 1.6.1 Android AAR
+  (apps/wordcraft-android/android/app/libs/piper-phonemize-1.6.1.aar) — GPL-3.0 with bundled
+  espeak-ng and its data, https://github.com/csukuangfj/piper-phonemize. It turns text into phoneme
+  codepoints for the Piper voice; the app is free and non-commercial.
+- Supertonic 3 int8 voice weights (downloaded by the app on demand, not bundled) — OpenRAIL-M,
+  https://huggingface.co/csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11. The model card
+  carries the use-based restrictions and attribution terms.
+- Piper ru_RU-irina-medium voice (downloaded on demand from
+  https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-piper-ru_RU-irina-medium.tar.bz2,
+  not bundled). The model card names the RHVoice dataset and states that the dataset license is
+  unknown; the archive also carries espeak-ng GPL-3.0 data. The app downloads it only on the
+  user's command.
+- Apache Commons Compress 1.26.2 — Apache License 2.0, used only to unpack the Piper archive.
+- Rust crates from crates.io (Cargo.lock lists them), each under its own license.
+
+Downloaded at build time, never in this repository, bundled in the app with their licenses:
+
+- Carlito, Caladea, STIX Two Math and Courier Prime typefaces (from google/fonts, pinned to a commit
+  and checked against their SHA-256) — SIL Open Font License 1.1.
+- Liberation Sans, Serif and Mono 2.1.5 (from liberation-fonts' release, checked against its
+  SHA-256) — SIL Open Font License 1.1.
+
+WordCraft for Android is not affiliated with or endorsed by Microsoft. Word is a trademark of
+Microsoft Corporation.
